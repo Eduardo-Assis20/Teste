@@ -19,9 +19,9 @@ Perguntas respondidas
 - Qual o saldo de gols do Brasil?
 
 Limitações
--A análise foi baseada exclusivamente nos dados disponibilizados na planilha;
--Não foram considerados fatores externos, como ranking FIFA, nível técnico dos adversários, posse de bola, finalizações, xG ou minutos jogados;
--Portanto, as conclusões descrevem o desempenho observado nas partidas, mas não permitem inferir a força relativa dos adversários ou a qualidade individual dos jogadores;
+- A análise foi baseada exclusivamente nos dados disponibilizados na planilha;
+- Não foram considerados fatores externos, como ranking FIFA, nível técnico dos adversários, posse de bola, finalizações, xG ou minutos jogados;
+- Portanto, as conclusões descrevem o desempenho observado nas partidas, mas não permitem inferir a força relativa dos adversários ou a qualidade individual dos jogadores;
 
 Conclusões
 - O Brasil disputou 10 jogos, obtendo 6 vitórias,2 empates e 2 derrotas;
