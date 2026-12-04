@@ -1,3 +1,0 @@
-Meu primeiro código print('Olá mundo!')
-
-Mais uma linha aqui x=1
