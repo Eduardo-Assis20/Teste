@@ -34,4 +34,5 @@
 
 ### **📁 Arquivos**
 - Notebook completo: analise-selecao_brasileira.ipynb
-- Base de dados
+- https://docs.google.com/spreadsheets/d/e/2PACX-1vSFryvpUcxXl9dmdzoFfQSzdDP0SFxZ7IonfmmNY_BK4dsWDLissYXJaG2ZXEX_ZmiWZiFBnvfRKAdD/pub?gid=0&single=true&output=csv Base de dados
+
