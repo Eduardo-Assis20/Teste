@@ -8,7 +8,7 @@
 - Identificar a espinha dorsal dos titulares;
 
 ### **🛠 Tecnologias utilizadas**
-- Google Planilhas(fonte de dados);
+- Google Planilhas(fonte de dados/CSV público);
 - Python(pandas, matplotlib, collections);
 
 ### **❓Perguntas respondidas**
