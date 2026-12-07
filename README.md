@@ -33,3 +33,4 @@
 - A maior vitória foi contra a Singapura(7x0) e as maiores derrotas foram contra a Noruega(1x2) e contra o Japão(2x3);
 
 ### **📁 Arquivos**
+- analise-selecao_brasileira.ipynb
