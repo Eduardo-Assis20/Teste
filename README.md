@@ -31,8 +31,3 @@
 - O Brasil marcou pelo menos um gol em todas as partidas, mostrando uma consistência ofensiva;
 - O jogador que foi o artilheiro mais vezes nas competições foi Vinicius Júnior(2 vezes na Copa e 2 vezes nos Amistosos);
 - A maior vitória foi contra a Singapura(7x0) e as maiores derrotas foram contra a Noruega(1x2) e contra o Japão(2x3);
-
-### **📁 Arquivos**
-- Notebook completo: analise-selecao_brasileira.ipynb
-- https://docs.google.com/spreadsheets/d/e/2PACX-1vSFryvpUcxXl9dmdzoFfQSzdDP0SFxZ7IonfmmNY_BK4dsWDLissYXJaG2ZXEX_ZmiWZiFBnvfRKAdD/pub?gid=0&single=true&output=csv Base de dados
-
