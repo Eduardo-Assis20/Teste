@@ -33,9 +33,10 @@
 - A maior vitória foi contra a Singapura(7x0) e as maiores derrotas foram contra a Noruega(1x2) e contra o Japão(2x3);
 
 ### **📈 Imagens dos gráficos**
-- <img width="554" height="496" alt="image" src="https://github.com/user-attachments/assets/32d5b3dc-895f-4dbb-b919-d611a0fc85bf" />
+- <img width="475" height="411" alt="image" src="https://github.com/user-attachments/assets/8415cae2-2979-4e41-8597-0ca04c4e4016" />
 - <img width="825" height="913" alt="image" src="https://github.com/user-attachments/assets/5e281a7d-935a-4744-a912-5707f43016a9" />
 - <img width="567" height="552" alt="image" src="https://github.com/user-attachments/assets/a2e12c1e-03f2-4435-ba53-cbc6699a26d7" />
 - <img width="563" height="573" alt="image" src="https://github.com/user-attachments/assets/bf5e2786-a345-4e1d-8883-18c821e5256d" />
-- <img width="485" height="410" alt="image" src="https://github.com/user-attachments/assets/67d3eec3-4bb2-4bd2-a329-e5d27c630e49" />
+- <img width="485" height="410" alt="image" src="https://github.com/user-attachments/assets/9880ab4c-57f0-4f02-86f6-52c376cc0ab1" />
+
 
